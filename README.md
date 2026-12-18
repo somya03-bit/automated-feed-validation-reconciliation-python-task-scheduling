@@ -93,8 +93,6 @@ Create a daily task with action **Start a program**:
 - In the original Oracle script, error logs can be written to an `Info` sheet; inspect them when present.
 - The batch detects nonzero process exit codes, but scripts that suppress errors internally can still yield incomplete results.
 
-## Security
-Never commit corporate network paths, credentials, real feed extracts, or proprietary configuration values without authorization. Use sanitized or synthetic examples for a public portfolio.
 
 ## Author
 **Somya Singhal** | Python, SQL, ETL, Data Quality & Reconciliation
