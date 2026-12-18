@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.log
+*.txt
+!requirements.txt
